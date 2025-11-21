@@ -47,7 +47,7 @@ export class Dictionary {
 
 
   /**
-   * Set the list of words of the dictionary. a new Circle from a diameter.
+   * Set the list of words of the dictionary.
    *
    * @param {string[]} wordlist A sorted array of strings.
    */
